@@ -18,23 +18,27 @@ $today_time = date("H");
 $today_a = date("a");
 
 // database connection config
-$dbHost = 'localhost';
+$dbHost = '127.0.0.1';
 $dbUser = 'root';
 $dbPass = '';
 $dbName = 'db_bong';
 
 try {
-    
+
     $conn = new PDO("mysql:host=$dbHost;dbname=$dbName", $dbUser, $dbPass);
     $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
+} catch (PDOException $e) {
+    echo "Connection failed: " . $e->getMessage();
 }
-catch(PDOException $e)
-    { echo "Connection failed: " . $e->getMessage(); }
 
-$link  = mysqli_connect("$dbHost","$dbUser","$dbPass","$dbName");
+$link = mysqli_connect("$dbHost", "$dbUser", "$dbPass", "$dbName");
 
-if(isset($_SESSION['user_id'])){ $userId = $_SESSION['user_id']; }else{ $userId = ""; }
+if (isset($_SESSION['user_id'])) {
+    $userId = $_SESSION['user_id'];
+} else {
+    $userId = "";
+}
 
 # Get user details
 $user = $conn->prepare("SELECT * FROM bs_user WHERE user_id = '$userId'");
@@ -45,8 +49,8 @@ $user_data = $user->fetch();
 $thisFile = str_replace('\\', '/', __FILE__);
 $docRoot = '/project-bong/';
 
-$srvRoot  = str_replace('global-library/database.php', '', $thisFile);
-$webRoot  = '/project-bong/';
+$srvRoot = str_replace('global-library/database.php', '', $thisFile);
+$webRoot = '/project-bong/';
 
 if (!defined('WEB_ROOT')) {
     define('WEB_ROOT', $webRoot);
