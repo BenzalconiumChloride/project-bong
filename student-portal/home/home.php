@@ -1,14 +1,45 @@
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/landing.css">
 <style>
+    /* Aggressive fix for centering and width */
+    .game-area-container {
+        max-width: 1200px !important;
+        margin: 0 auto !important;
+        width: 100% !important;
+        display: block !important;
+    }
+
     .hero-section {
-        border-radius: 20px;
-        overflow: hidden;
-        margin-top: 20px;
+        width: 100% !important;
+        max-width: 1200px !important;
+        margin: 0 auto !important;
+        height: auto !important;
+        min-height: auto !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        box-sizing: border-box !important;
+    }
+
+    .hero-content {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+    }
+
+    .game-cards-container {
+        width: 100% !important;
+        display: flex !important;
+        justify-content: center !important;
+        gap: 20px !important;
+        margin-top: 20px !important;
     }
 
     .landing-card {
         margin-bottom: 20px;
+        flex: 0 1 320px;
     }
 </style>
 <?php include 'navbar.php'; ?>
@@ -52,6 +83,8 @@
                     </div>
                 </a>
             </div>
+
+
         </div>
     </div>
 
@@ -65,5 +98,4 @@
             </a>
         </div>
     </div>
-
 </div>

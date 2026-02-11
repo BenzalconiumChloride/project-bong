@@ -37,6 +37,8 @@ $pageTitle = "Reading Adventure";
 <body class="bg-light">
     <?php include 'include/header.php'; ?>
     <?php include 'navbar.php'; ?>
+
+
     <div class="game-area-container">
         <header>
             <h1><i class="fas fa-book"></i> Reading & Math Adventure <i class="fas fa-calculator"></i></h1>

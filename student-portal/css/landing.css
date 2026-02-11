@@ -2,19 +2,24 @@
 
 /* Hero Section with Glassmorphism */
 .hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    padding: 60px 20px;
-    background: rgba(255, 255, 255, 0.85);
-    /* Semi-transparent white */
+    padding: 25px 20px;
+    background: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(10px);
     border-radius: 20px;
-    margin-bottom: 40px;
+    margin-bottom: 20px;
     box-shadow: 0 15px 35px rgba(93, 138, 168, 0.15);
     /* Soft blue shadow */
     position: relative;
     overflow: hidden;
     border: 3px dashed #a1c4fd;
     /* Matching main theme border */
+    width: 100%;
+    max-width: 100%;
 }
 
 /* Floating Shapes Background */
@@ -60,15 +65,15 @@
 
 .hero-content {
     position: relative;
+    width: 100%;
     z-index: 2;
 }
 
 .hero-title {
     font-family: 'Fredoka One', cursive;
-    font-size: 3.5rem;
+    font-size: 1.6rem;
     color: #5d8aa8;
-    /* Main Blue */
-    margin-bottom: 20px;
+    margin-bottom: 8px;
     text-shadow: 3px 3px 0 #afeeee;
     /* Playful shadow */
     animation: bounceInDown 1s cubic-bezier(0.215, 0.610, 0.355, 1.000);
@@ -76,11 +81,11 @@
 
 .hero-subtitle {
     font-family: 'Comic Neue', cursive;
-    font-size: 1.5rem;
+    font-size: 1.1rem;
     color: #666;
-    max-width: 700px;
-    margin: 0 auto 40px;
-    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto 20px;
+    line-height: 1.4;
 }
 
 /* Cards Container */
@@ -208,14 +213,13 @@
 .analytics-banner {
     background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
     border-radius: 20px;
-    padding: 40px;
+    padding: 30px 20px;
     text-align: center;
     color: white;
-    margin-top: 60px;
+    margin-top: 20px;
     position: relative;
     overflow: hidden;
     box-shadow: 0 10px 25px rgba(253, 160, 133, 0.4);
-    animation: slideUp 0.8s ease-out 0.5s backwards;
 }
 
 .analytics-content {
